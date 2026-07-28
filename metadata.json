@@ -1,0 +1,6 @@
+{
+  "name": "PaisaTrack AI",
+  "description": "Personal AI-powered expense tracker with smart budgets, bill scanner, reports, and Indian financial tools.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
